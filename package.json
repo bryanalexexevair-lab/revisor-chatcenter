@@ -1,0 +1,11 @@
+{
+  "name": "revisor-chatcenter",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node preparar.mjs https://localhost:3000 && node servidor.cjs"
+  },
+  "dependencies": {
+    "office-addin-dev-certs": "3.0.1"
+  }
+}

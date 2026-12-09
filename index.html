@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Revisor ChatCenter</title>
+<script src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script>
+<script defer src="motor.js"></script><script defer src="panel.js"></script>
+<style>
+*{box-sizing:border-box}body{font:14px/1.5 system-ui,sans-serif;margin:0;color:#112a42;background:#f3f7fa}
+header{background:#15334f;color:white;padding:20px}h1{font-size:21px;margin:0}main{padding:16px}
+label,select,button{display:block;width:100%}label{font-weight:600;margin-top:10px}
+select,button{font:inherit;padding:9px;border:1px solid #a5b5c2;border-radius:6px;background:white;color:inherit;text-align:left}
+button{cursor:pointer;margin-top:8px}button:disabled{opacity:.55;cursor:wait}button.primary{background:#006d76;color:white;border:0;text-align:center;font-weight:700}
+article{margin-top:12px}p{overflow-wrap:anywhere}#summary{white-space:pre-line;font-variant-numeric:tabular-nums}#results button{overflow-wrap:anywhere}small{display:block;margin-top:8px}
+</style>
+<header><h1>Revisor ChatCenter</h1></header>
+<main>
+<label for="year">Consolidado</label><select id="year"></select>
+<label for="month">Hoja mensual</label><select id="month"></select>
+<button class="primary" id="scan">Encontrar diferencias</button>
+<button id="watch">Activar vigilancia y recuperación</button>
+<small>La recuperación guarda la última fecha válida en este navegador y la escribe como valor si la fecha vuelve a 1900.</small>
+<p id="status" role="status"></p><p id="summary"></p>
+<article id="results" aria-label="Resultados"></article><button id="more" hidden>Ver más resultados</button>
+</main></html>

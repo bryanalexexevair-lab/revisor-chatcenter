@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OfficeApp xmlns="http://schemas.microsoft.com/office/appforoffice/1.1"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xmlns:bt="http://schemas.microsoft.com/office/officeappbasictypes/1.0"
+ xmlns:ov="http://schemas.microsoft.com/office/taskpaneappversionoverrides"
+ xsi:type="TaskPaneApp">
+ <Id>5c41e27d-9837-40c3-9134-c94bfa9e1536</Id>
+ <Version>1.0.0.0</Version>
+ <ProviderName>ChatCenter</ProviderName>
+ <DefaultLocale>es-ES</DefaultLocale>
+ <DisplayName DefaultValue="Revisor ChatCenter"/>
+ <Description DefaultValue="Revisa productividad mensual, diaria y fechas."/>
+ <IconUrl DefaultValue="__HTTPS__/icon32.png"/>
+ <HighResolutionIconUrl DefaultValue="__HTTPS__/icon80.png"/>
+ <Hosts><Host Name="Workbook"/></Hosts>
+ <Requirements><Sets DefaultMinVersion="1.1"><Set Name="SharedRuntime" MinVersion="1.1"/><Set Name="ExcelApi" MinVersion="1.9"/></Sets></Requirements>
+ <DefaultSettings><SourceLocation DefaultValue="__HTTPS__/index.html"/></DefaultSettings>
+ <Permissions>ReadWriteDocument</Permissions>
+ <VersionOverrides xmlns="http://schemas.microsoft.com/office/taskpaneappversionoverrides" xsi:type="VersionOverridesV1_0">
+  <Requirements><bt:Sets DefaultMinVersion="1.1"><bt:Set Name="SharedRuntime" MinVersion="1.1"/><bt:Set Name="ExcelApi" MinVersion="1.9"/></bt:Sets></Requirements>
+  <Hosts><Host xsi:type="Workbook">
+   <Runtimes><Runtime resid="Panel.Url" lifetime="long"/></Runtimes>
+   <DesktopFormFactor>
+    <FunctionFile resid="Panel.Url"/>
+    <ExtensionPoint xsi:type="PrimaryCommandSurface">
+     <OfficeTab id="TabHome">
+      <Group id="ChatCenter.Group">
+       <Label resid="Group.Label"/>
+       <Icon><bt:Image size="16" resid="Icon.16"/><bt:Image size="32" resid="Icon.32"/><bt:Image size="80" resid="Icon.80"/></Icon>
+       <Control xsi:type="Button" id="ChatCenter.Open">
+        <Label resid="Panel.Label"/>
+        <Supertip><Title resid="Panel.Label"/><Description resid="Panel.Description"/></Supertip>
+        <Icon><bt:Image size="16" resid="Icon.16"/><bt:Image size="32" resid="Icon.32"/><bt:Image size="80" resid="Icon.80"/></Icon>
+        <Action xsi:type="ShowTaskpane"><SourceLocation resid="Panel.Url"/></Action>
+       </Control>
+      </Group>
+     </OfficeTab>
+    </ExtensionPoint>
+   </DesktopFormFactor>
+  </Host></Hosts>
+  <Resources>
+   <bt:Images><bt:Image id="Icon.16" DefaultValue="__HTTPS__/icon16.png"/><bt:Image id="Icon.32" DefaultValue="__HTTPS__/icon32.png"/><bt:Image id="Icon.80" DefaultValue="__HTTPS__/icon80.png"/></bt:Images>
+   <bt:Urls><bt:Url id="Panel.Url" DefaultValue="__HTTPS__/index.html"/></bt:Urls>
+   <bt:ShortStrings><bt:String id="Group.Label" DefaultValue="ChatCenter"/><bt:String id="Panel.Label" DefaultValue="Abrir revisor"/></bt:ShortStrings>
+   <bt:LongStrings><bt:String id="Panel.Description" DefaultValue="Encuentra diferencias entre los totales y abre las celdas que debes revisar."/></bt:LongStrings>
+  </Resources>
+ </VersionOverrides>
+</OfficeApp>
